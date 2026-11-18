@@ -1,0 +1,50 @@
+This is BibTeX, Version 0.99d (TeX Live 2024)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: iucr_main.aux
+The style file: iucr.bst
+Database file #1: ref.bib
+Warning--to sort, need author or key in noauthor_high-efficiency_nodate
+Warning--empty author in noauthor_high-efficiency_nodate
+Warning--empty year in noauthor_high-efficiency_nodate; set to ????
+You've used 45 entries,
+            2981 wiz_defined-function locations,
+            926 strings with 17014 characters,
+and the built_in function-call counts, 36760 in all, are:
+= -- 3341
+> -- 3476
+< -- 16
++ -- 1007
+- -- 948
+* -- 3597
+:= -- 5638
+add.period$ -- 133
+call.type$ -- 45
+change.case$ -- 498
+chr.to.int$ -- 45
+cite$ -- 51
+duplicate$ -- 1081
+empty$ -- 1627
+format.name$ -- 1126
+if$ -- 7388
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 44
+newline$ -- 189
+num.names$ -- 220
+pop$ -- 1386
+preamble$ -- 1
+purify$ -- 496
+quote$ -- 0
+skip$ -- 1495
+stack$ -- 0
+substring$ -- 1397
+swap$ -- 247
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 536
+warning$ -- 3
+while$ -- 191
+width$ -- 0
+write$ -- 536
+(There were 3 warnings)
