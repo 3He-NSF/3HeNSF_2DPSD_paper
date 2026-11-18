@@ -1,0 +1,337 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{xspace}
+
+\definecolor{responseblue}{RGB}{0,75,160}
+\hypersetup{colorlinks=true,linkcolor=responseblue,urlcolor=responseblue}
+
+\newcommand{\He}{\textsuperscript{3}He\xspace}
+\newcommand{\Hensf}{$^3$He filter}
+\newcommand{\comment}[1]{\textbf{#1}}
+% \newcommand{\response}[1]{\par\noindent\textcolor{responseblue}{\textbf{Response:} #1}\par\medskip}
+\newcommand{\response}[1]{\par\vspace{1pt}\noindent\textbf{Response:} #1\par}
+\newcommand{\quoteplaceholder}{\textcolor{responseblue}{[Insert the exact revised text from the manuscript here.]}}
+\newcommand{\responseDate}{\today}
+
+\begin{document}
+\begin{flushright}
+\responseDate
+\end{flushright}
+
+% \noindent\textbf{Manuscript title:} \emph{Polarized neutron diffraction with ex-situ \He neutron spin filter and two-dimensional detector for noncollinear incommensurate magnetic order}
+
+\bigskip
+
+Dear Editor,
+
+We thank you and the reviewers for the careful evaluation of our manuscript and for the constructive and helpful comments. We have considered all of the comments point by point and have revised the manuscript accordingly. The reviewers' comments are reproduced below in bold type, followed by our point-by-point responses and the corresponding locations in the revised manuscript.
+
+We hope that the revisions and clarifications adequately address all of the reviewers' concerns and that the manuscript is now suitable for publication in the \emph{Journal of Applied Crystallography}.
+
+Yours sincerely,\\
+Shingo Takahashi
+
+\section*{Response to Reviewer 1}
+\subsection*{General comments}
+\comment{The authors report an instrumental demonstration combining an ex-situ \He\ filter with a 2D detector to perform polarization analysis of magnetic reflections outside the horizontal scattering plane.
+This work illustrates the value of out-of-plane coverage.
+The manuscript is generally well organized, and the measurements on Mn$_3$WO$_6$ demonstrate the capabilities of the new setup and the importance of this instrument setup.
+I recommend publication after the concerns below have been addressed.}\\
+\response{We thank Reviewer 1 for the positive assessment of our work and for the constructive suggestions. We have addressed each comment as follows.}
+
+\subsection*{Comment 1}
+\comment{A search for ``\He filter and 2D detector'' identifies instruments that appear closely relevant to the reported setup, including POPLAR (Li et al., Struct. Dyn. 13, 024301 (2026)), DMEAND (Cao et al., Crystals 9(1), 5 (2019)), and IMAGINE-X (Fu et al., Rev. Sci. Instrum. 97, 073301 (2026)). These instruments use a \He filter and a scintillator-based 2D detector. Please consider discussing them alongside the instruments already mentioned in the introduction.}\\
+\response{
+We have added references to POPLAR, DEMAND, and IMAGINE-X in the Introduction and briefly described their instrumental capabilities.
+We have also clarified that the present study focuses on polarization analysis of magnetic reflections outside the horizontal scattering plane using a \He spin filter analyzer and a 2D detector.
+    }
+[Revised version: Introduction, page 4.]\\
+Related developments in polarized neutron diffraction have been reported at several neutron facilities.
+For single-crystal diffraction, POLI at MLZ and DEMAND at HFIR have polarization-analysis capabilities.
+In particular, DEMAND combines a scintillator-based 2D detector with half-polarized neutron diffraction.
+For powder diffraction, WOMBAT at ANSTO and D1B at ILL have employed \He neutron spin filters.
+The latter uses a one-dimensional detector array covering a wide range of scattering angles in the horizontal plane.
+For inelastic neutron scattering, \He spin filters have been used in MACS at NIST and LET at ISIS, which employ 1D and 2D detectors, respectively.
+HYSPEC at ORNL also combines polarization analysis with 2D detection, but uses radial supermirror analyzers instead of \He spin filters.
+Other developments include POPLAR at HFIR, a beamline dedicated to the development of polarized-neutron techniques, and IMAGINE-X at HFIR, where a cryogenic neutron spin flipper has been developed for polarized Laue diffraction.
+Nevertheless, quantitative demonstrations of polarization analysis of magnetic reflections outside the horizontal scattering plane using a \Hensf~analyzer and a 2D detector remain limited.
+These developments highlight the importance of extending polarized neutron measurements to three-dimensional reciprocal space.
+
+\subsection*{Comment 2}
+\comment{Figure 2: Please consider replacing ``Incident neutron'' with ``Polarized neutron'' or illustrating the analyzer in the figure. The polarization of the Heusler polarizer could be determined independently, should be reported and compared with the value derived from the measurements presented here.}
+\response{We have revised Figure 2 to replace the incident beam as a polarized neutron beam.
+The polarization of the Heusler monochromator was not measured independently in the present experiment.}
+[Revised version: Section 2, page 8, Fig.~2.]\\
+
+\subsection*{Comment 3}
+\comment{Terminology: I suggest using ``\He filter'' instead of ``\He-NSF,'' since ``NSF'' can easily be confused with ``non-spin-flip,'' which is also used in the manuscript.}
+\response{We have replaced ``\He-NSF'' with ``\He filter'' throughout the manuscript.}
+[Revised version: throughout the manuscript.]
+
+
+\subsection*{Comment 4}
+\comment{Measurement times: Rather than stating that measurements took 5 minutes for nuclear reflections and 20 minutes for magnetic reflections, please report the practical counting time before each polarization flip, which could show the time limit for the measurements in general. The number of sample rotation angles or the counting time per angle would be good to mentioned besides 5 min and 20 min. The required measurement time depends on factors such as signal strength and sample size, so this information would help readers assess the method's practical use.}
+\response{We have added the practical counting time before each polarization flip, together with the counting time per angle and the rotation step used in the measurements discussed. We also clarify that the required time depends on the signal strength, sample size, and desired statistical precision.}
+% [Revised version page 9, lines 21--27, page 10, line 1.]\\
+[Revised version: Section 3, page 9--10.]\\
+The counting time before each polarization flip was 5 min for nuclear reflections and 20 min for magnetic reflections.
+Thus, the total counting time required to obtain both spin channels at each $\omega$ angle was 10 min and 40 min for nuclear and magnetic reflections, respectively, excluding the time required for polarization flipping and sample rotation.
+These counting times were selected based on the observed count rates, which depend on the sample size, scattering intensity, and instrumental conditions.
+The sample rotation angle $\omega$ was scanned in steps of $0.1^\circ$ to cover the rocking curve of each reflection.
+
+\subsection*{Comment 5}
+\comment{Extinction effects: Please discuss whether extinction effects were considered when determining the polarization from the spin-flip and non-spin-flip intensities. Extinction could significantly affect the analysis based on a single nuclear reflection.}
+\response{
+Extinction effects can influence the absolute intensities of Bragg reflections.
+However, the \He polarization and the incident neutron polarization were evaluated from intensity ratios measured using the same nuclear reflection.
+For a purely nuclear reflection, the scattering amplitude is independent of the neutron spin state.
+Therefore, the extinction effect is expected to contribute the same multiplicative factor to both measurements and thus cancel in the intensity ratios.
+Consequently, no explicit extinction correction was applied when evaluating the \He polarization and the incident neutron polarization.
+We have added a discussion of this point in the manuscript.
+}
+[Revised version: Section 4.1, page 15.]\\
+Extinction effects may reduce the absolute intensities of nuclear Bragg reflections.
+However, the \He polarization and the incident neutron polarization were determined from intensity ratios measured using the same nuclear reflection.
+Since the extinction effect is expected to be the same under identical scattering conditions, its contribution cancels in these ratios.
+Therefore, no explicit extinction correction was applied to the polarization evaluation.
+
+
+\subsection*{Comment 6}
+\comment{Figure 4 and peak fitting: the authors need to clarify whether the data shown are raw or corrected in the caption or in the figure. The peak appears to include only two to four data points, which may be insufficient for a reliable determination of its intensity. Please explain the assumed peak shape (e.g., Gaussian or Lorentzian) and justify its use. Given the detector's relatively coarse pixel resolution, please also provide uncertainties for each component of the reported q$_1$ vector, (0.059, 0.019, 0.5), and explain how much pixel resolution affect the resolution of the q-vector.}
+\response{
+Figure 4 shows the observed intensities of the nuclear Bragg reflection before polarization correction.
+We have clarified this in the figure caption.
+
+Figure 4 shows the data measured at $\omega=-44.9^\circ$ with Gaussian fitting curves.
+We performed $\omega$ scans to measure the rocking curves of the nuclear reflection.
+The integrated intensities used to evaluate the \He polarization were obtained by box integration at each $\omega$.
+We have removed the Gaussian fitting curves from Fig. 4(c).
+
+The magnetic propagation vector $\boldsymbol{q}_1$ was determined from the unpolarized neutron diffraction data shown in Fig. 7.
+The detector pixel pitch of 4 mm corresponds to a reciprocal-space sampling interval of approximately $0.012\ \text{\AA}^{-1}$ in the vertical direction.
+The sample was rotated in steps of $0.1^\circ$, corresponding to a reciprocal-space sampling interval of approximately $0.003\ \text{\AA}^{-1}$ in the horizontal plane.
+We have clarified this point in the manuscript.
+    }
+% ACTION REQUIRED before resubmission: determine and report uncertainties for all three q_1 components; sampling intervals do not suffice.
+[Revised version: Section 4.1, page 17, Fig.~4.]\\
+Removed Gaussian fitting.
+
+[Revised version: Section 4.2, page 16.]\\
+This rotation step corresponds to a reciprocal-space sampling interval of approximately $0.003\ \text{\AA}^{-1}$ in the horizontal plane at a scattering angle of $32^\circ$, while the detector pixel pitch of 4 mm corresponds to approximately $0.012\ \text{\AA}^{-1}$ in the vertical direction.
+
+\subsection*{Comment 7}
+\comment{Performance and limitations: In addition to emphasizing the advantages of the new setup, it would be useful to also discuss its practical performance and limitations.}
+\response{
+We have expanded Section 5 to discuss the practical performance and limitations of the present setup.
+In addition to the angular acceptance and limitations of the \textit{ex-situ} configuration, we have discussed the challenges of combining the present setup with a sample magnet.
+In particular, stray magnetic fields may affect the magnetic-field homogeneity around the \Hensf and accelerate the relaxation of the \He polarization.
+Further optimization of the magnetic-field configuration will be necessary for future high-field measurements.
+}
+[Revised version: Section 5, page 21.]\\
+In the present setup, the angular acceptance of the \Hensf is limited to $\pm4^\circ$, mainly by its geometry and distance from the sample. This range could be extended by using a larger \He cell or reducing the sample-to-cell distance.
+We plan to develop a compact sample guide-field coil to reduce this distance and extend the angular acceptance.
+
+[Revised version: page 21, page 23, Section 5.]\\
+Another challenge is combining the present setup with a sample magnet to study field-induced magnetic phases.
+Stray fields from the sample magnet may disturb the magnetic-field homogeneity around the \Hensf and accelerate the relaxation of the \He polarization.
+Nevertheless, polarization analysis using a \Hensf analyzer under magnetic fields up to 3 T has been demonstrated on the D33 instrument at ILL~\cite{singh_transition_2023}.
+These extensions would allow the present method to be applied to a broader range of magnetic materials.
+
+\subsection*{Comment 8}
+\comment{I suggest the authors to consider including key parameters such as the setup's angular coverage (4$^\circ$), the initial polarization of the \He cell, and the cell's relaxation time in the abstract.}
+\response{We thank the reviewer for this helpful suggestion. We have added the setup's angular coverage, the initial \He polarization, and the cell relaxation time to the abstract.}
+[Revised version: Abstract, page 2.]\\
+The \Hensf~was operated in an \textit{ex-situ} configuration, where the \He polarization was generated in a separate apparatus and then transported to the beamline for the neutron measurements.
+The \He cell enables polarization analysis over an angular range of $\pm 4^{\circ}$, with an initial \He polarization of $0.81 \pm 0.05$ and a spin-relaxation time of $131.1 \pm 0.7$ h.
+
+
+\section*{Response to Reviewer 2}
+\subsection*{General comments}
+\comment{The manuscript (JAC: ei5155) by Takahashi describes the development of a polarized neutron diffraction instrument that combines a 3He spin filter with a two-dimensional detector and demonstrates its application to a multiferroic material Mn3WO6 exhibiting complex incommensurate magnetic ordering.
+Full neutron polarization analysis using a 3He spin filter as an analyzer and a two-dimensional detector has been well established and applied for studies of magnetic materials on small angle neutron scattering (SANS) instruments at facilities worldwide, including the ILL and NIST.
+The novelty of this work lies in extending this capability to a triple axis spectrometer/diffractometer equipped with a two-dimensional detector, enabling polarization analysis at substantially larger momentum transfers Q and providing access to reflections both in and out of scattering plane.
+The experimental approach is well conceived, and the polarized beam calibration and polarization efficiency correction has been performed using known and established methods.
+The authors demonstrate the utility of this setup by applying polarization analysis to investigate incommensurate magnetic ordering of Mn$_3$WO$_6$, particularly through measurements outside the scattering planes.
+This development helps to extend polarization analysis to magnetic reflections across a broader three-dimensional reciprocal space region than is accessible using SANS polarization analysis.
+Overall, the work is suited to the Journal of Applied Crystallography.
+I recommend publication, provided that the authors adequately address the following comments.}
+
+We thank Reviewer 2 for the detailed and constructive evaluation, and for recognizing the suitability and significance of this work for the \emph{Journal of Applied Crystallography}. We have addressed the comments as follows.
+
+\subsection*{Comment 1}
+\comment{In Section 4.2, it is important to discuss the polarization selection rules for the polarized neutron configuration when interpreting the non-spin flip and spin flip scattering contributions. In particular, the authors should clarify the vector relationships among the neutron polarization, the scattering vector Q, and the magnetic moment, and explain what determines the respective NSF and SF magnetic scattering contributions.}
+\response{
+Only the component of the magnetic moment perpendicular to the scattering vector $\boldsymbol{Q}$ contributes to magnetic scattering.
+Of this component, the part parallel to the neutron polarization contributes to NSF scattering, while the perpendicular part contributes to SF scattering.
+We have also clarified how these selection rules apply to the present experimental geometry.
+    }
+[Revised version: Section 4.2, page 20.]\\
+We compared the measured asymmetries with those calculated for different magnetic moment directions.
+Only the component of the Fourier-transformed magnetic moment perpendicular to the scattering vector $\boldsymbol{Q}$ contributes to magnetic scattering, which is given by $\boldsymbol{M}_{\perp}=\boldsymbol{M}-(\boldsymbol{M}\cdot\hat{\boldsymbol{Q}})\hat{\boldsymbol{Q}}$.
+The component of $\boldsymbol{M}_{\perp}$ parallel to the neutron polarization contributes to non-spin-flip (NSF) scattering, whereas the perpendicular component contributes to spin-flip (SF) scattering.
+In the present geometry, the neutron polarization is parallel to the $z$ axis defined in Fig.~7(a).
+Therefore, the NSF and SF intensities arise from the $z$ and $xy$ components of $\boldsymbol{M}_{\perp}$, respectively, where the $xy$ plane contains the $a$ and $c$ axes.
+
+\subsection*{Comment 2}
+\comment{When discussing the need for a two-dimensional detector to measure reflections outside the scattering plane, the authors should acknowledge the standard practice of rotating or tilting a single crystal sample to bring nuclear or magnetic reflections of interest into the scattering plane. Please provide a brief discussion to clarify the specific advantages of using a two-dimensional detector for out-of-plane scattering measurements.}
+\response{Rotating or tilting a single-crystal sample is a standard approach for bringing selected reflections into the scattering plane.
+We have added a comparison explaining that the two-dimensional detector enables simultaneous observation of a range of out-of-plane directions and reduces the need for repeated sample reorientation, which is particularly advantageous for mapping multiple reflections and complex magnetic structures.}
+[Revised version: Introduction, page 3.]\\
+In conventional single-crystal neutron diffraction, out-of-plane reflections can be measured by rotating or tilting the sample to bring them into the scattering plane.
+In contrast, a two-dimensional (2D) detector enables simultaneous detection of reflections over a finite angular range, including those outside the scattering plane, without additional sample reorientation.
+Therefore, a 2D detector facilitates efficient exploration of three-dimensional reciprocal space.
+
+\subsection*{Comment 3}
+\comment{Since the instrument does not provide energy analysis on the scattered neutron side, it would be useful for the authors to discuss how inelastic scattering contributions in general, if any, affect the data analysis.}
+\response{We agree that inelastic scattering may contribute to the measured intensities because no energy analysis is performed on the scattered neutron side.
+We have added a discussion of its possible effects on the NSF and SF intensities in Section 3.}
+[Revised version: Section 3, page 11.]\\
+Since no energy analysis was performed on the scattered neutron side, inelastic scattering may contribute to the measured intensities.
+If such contributions overlap with the magnetic Bragg reflections, they may affect the integrated NSF and SF intensities as backgrounds.
+
+
+\subsection*{Comment 4}
+\comment{The instrumental flipping ratio for the measurement configuration appears to be missing from the manuscript. Reporting this value would be important for characterizing the performance of the polarized neutron instrument.}
+\response{We have added the flipping ratio estimated from the experimentally determined neutron polarizations of the Heusler polarizer and the \Hensf at $t=0$. The flipping ratio was estimated to be $R(0)=12.7\pm5.6$.}
+[Revised version: Section 4.1, page 15.]\\
+Using these parameters, we estimated the initial flipping ratio as $R(0) = (1+P_pP_a(0))/(1-P_pP_a(0)) = 12.7\pm 5.6$.
+
+\subsection*{Comment 5}
+\comment{The scattering angle coverage provided by the \He NSF is currently limited to 4$^\circ$. It would be useful for the authors to clarify the limit and discuss potential approaches to extending it.}
+\response{The angular acceptance of the present \Hensf~is limited to $\pm 4^\circ$, corresponding to an approximately 64 mm radius (16 detector channels) at the detector, mainly due to the setup geometry.
+This range could be extended by using a larger \He cell or reducing the sample-to-cell distance.
+We plan to develop a compact sample guide-field coil to allow the \Hensf~to be placed closer to the sample.
+We have added a discussion of the current limitation and these possible improvements in Section 5.}
+[Revised version: Section 5, page 21.]\\
+In the present setup, the angular acceptance of the \Hensf~is limited to $\pm 4^\circ$, mainly by its geometry and distance from the sample.
+This range could be extended by using a larger \He cell or reducing the sample-to-cell distance.
+We plan to develop a compact sample guide-field coil to reduce this distance and extend the angular acceptance.
+
+\subsection*{Comment 6}
+\comment{Since flipping the \He polarization via adiabatic fast passage (AFP) NMR results in a small loss of \He polarization per flip, it would be useful for the authors to quantify this loss.
+In polarized neutron diffraction experiments that require frequent polarization inversions, the cumulative loss from repeated AFP flips could become significant, leading to additional depolarization of the \He analyzer and a reduction in its performance.
+In such cases, using a conventional neutron spin flipper, such as a Mezei precession coil flipper or an adiabatic RF flipper, may be preferable. The authors should clarify the choice of neutron spin flipping method.}
+\response{
+The RF coil used in the present experiment was fabricated based on the design reported by Ino et al. (2012), who measured a \He polarization loss of $3.8\times10^{-4}$ per AFP flip.
+Before the present experiment, we tested our AFP system and confirmed that the polarization loss was less than $5\times10^{-4}$ per flip.
+We employed AFP NMR because it allows us to reverse the \He polarization with a small polarization loss and monitor the \He polarization through the NMR signal.
+However, we agree that repeated AFP flips can cause cumulative \He depolarization.
+Therefore, a conventional neutron spin flipper may be preferable for experiments requiring frequent polarization inversions.
+We have clarified the AFP loss and the choice of spin-flipping method in the revised manuscript.
+    }
+[Revised version: Section 2, page 7--9]\\
+The RF coil used for polarization analysis was fabricated based on the design reported by Ino et al., who measured a \He polarization loss of $3.8\times10^{-4}$ per AFP flip.
+In a preliminary test of our AFP system, the polarization loss was confirmed to be less than $5\times10^{-4}$ per flip.
+We employed AFP NMR because it allows us to reverse the \He polarization with a small polarization loss and monitor the \He polarization through the NMR signal.
+A conventional neutron spin flipper may be preferable for experiments requiring frequent polarization inversions.
+
+\subsection*{Comment 7}
+\comment{In Figure 2 caption, the authors state ``The neutron spins are adiabatically rotated to follow\ldots'', how was adiabatic spin rotation verified experimentally? Please see Comments 10 concerning the lower Pp.}
+\response{
+    The adiabatic rotation of the neutron spins was not independently verified in the present experiment.
+    As explained in our response to Comment 10, the neutron spin transport was not systematically optimized.
+    We have removed the assertion about adiabatic spin rotation from the caption of Fig.~2 and from Section 2.1.
+    }
+
+\subsection*{Comment 8}
+\comment{The authors assume I++ = I-- and I+- = I-+ for the multiferroic sample, have these equalities been experimented verified? If a neutron spin flipper is available in the incident beam path, these relations could be easily checked.}
+\response{These equalities were not experimentally verified in the present study.
+As described in Section 3, they were assumed based on the separation of nuclear and magnetic reflections and the negligible contribution expected from chiral magnetic scattering in the present experimental geometry.
+We agree that these relations can be checked experimentally using an incident neutron spin flipper, and we plan to verify them in future measurements.}
+
+\subsection*{Comment 9}
+\comment{The authors discuss variations in the neutron path length through the \He cell for different detector pixels. In addition to the pixel-dependent path lengths, the slight curvature of the cell windows, which may be necessary to maintain structural integrity at elevated temperatures during SEOP (Chen et al., Physics Procedia 42, 206 (2013)), may also affect the neutron path length. Have the authors accounted for these geometric effects in their data analysis?}
+\response{
+In the present analysis, we did not explicitly account for the curvature of the glass windows.
+We agree that the window curvature can affect the neutron path length through the \He gas and thus the cell opacity.
+In addition, variations in the glass-window thickness can affect the neutron transmission.
+We have clarified that these position-dependent effects were not explicitly considered in the present analysis and have added a reference to Chen et al. (2013).
+    }
+[Revised version: Section 4.1 page 13--14.]\\
+For flat cell windows, the path-length variation due to the angular acceptance of $\pm4^\circ$ is less than 0.25\%.
+However, the curvature of the glass windows can cause additional variations in the path length and thus affect the opacity~\cite{chen_neutron_2013}.
+These variations were not explicitly corrected, and the measured $\rho d$ values were used for all pixels in the present analysis.
+
+
+\subsection*{Comment 10}
+\comment{In line 284, the neutron polarization determined for the Heusler crystal polarizer appears lower than typical values, particularly at the relatively low neutron energy of 14.7 meV. Was neutron spin transport optimized for experimental configuration? The authors mention neutron depolarization in the guide field, but this issue warrants further discussion. Any imperfect neutron spin transport/neutron depolarization decreases Pp. The authors should clarify how the guide field configuration and spin transport conditions were optimized.}
+\response{
+In the present experiment, a sample guide field of approximately 1 mT was applied to maintain the neutron spin polarization.
+However, we did not systematically optimize the neutron spin transport because changes in the guide-field configuration could affect the magnetic-field homogeneity around the \Hensf.
+The measured value of $P_p=0.86\pm0.06$ represents the effective incident neutron polarization, including possible depolarization during neutron spin transport.
+Therefore, the relatively low value of $P_p$ may partly result from imperfect spin transport, although its contribution could not be independently determined.
+We have clarified these points in the revised manuscript.
+    }
+[Revised version: Section 4.1, page 15.]\\
+Since magnetic-field inhomogeneity can accelerate the relaxation of \He polarization, we did not systematically optimize the guide-field configuration to avoid disturbing the magnetic-field homogeneity around the \Hensf.
+% Future work should optimize neutron spin transport while maintaining the magnetic-field homogeneity around the \Hensf.
+
+\subsection*{Comment 11}
+\comment{The meaning of ``K/Rb (mol)'' in Table 1 is unclear. Does this refer to the vapor density ratio of K to Rb? If so, the reported value appears unusually high in view of the high \He polarization achieved in the experiments (Babcock et al., 2003; Chen et al., 2007 listed in the manuscript). The authors should clarify this point. Alternatively, this parameter could be removed if it is not essential to the discussion.}
+\response{The K/Rb ratio was included as one of the cell specifications. Since this parameter is not essential to the present study, we have removed it from Table 1.}
+[Revised version: Section 2.2, page 7, Table~1.]\\
+
+
+\subsection*{Comment 12}
+\comment{In line 284, the environment background is unclear.}
+\response{We have clarified what is included in the environment background.
+These include ambient radiation, electronic noise, and scattering from materials other than the sample.}
+[Revised version: Section 4.1, page 15.]\\
+The environmental background includes ambient radiation, electronic noise, and scattering from materials other than the sample.
+
+\subsection*{Other minor comment 1}
+\comment{It would be useful for the authors to discuss the potential need for and feasibility of extending the setup to accommodate higher magnetic fields at the sample for other applications.}
+\response{
+    Extending the present setup to high magnetic fields would broaden its applications to materials exhibiting field-induced magnetic phases.
+    However, stray fields from the sample magnet may accelerate the relaxation of the \He polarization, making such measurements challenging.
+    We have added a discussion of this limitation and the feasibility of high-field polarization analysis, referring to the previous demonstration using a \Hensf analyzer under magnetic fields up to 3 T on D33 at ILL (Singh et al., 2023).
+    }
+[Revised version: Section 5, page 21--23.]\\
+Extending the present setup to high magnetic fields would enable studies of field-induced magnetic phases.
+However, such measurements are challenging because stray fields from the sample magnet may cause the decrease of the \He polarization.
+Nevertheless, polarization analysis using a \Hensf analyzer under magnetic fields up to 3 T has been demonstrated on the D33 instrument at ILL (Singh et al., 2023).
+Such an extension would allow the present method to be applied to a broader range of magnetic materials.
+
+\subsection*{Other minor comment 2}
+\comment{It would be useful for the authors to specify the minimum accessible scattering angle when the \He spin filter is positioned near the beam stop, as this determines the low Q measurement limit related to the polarized beam setup}
+\response{
+In the present configuration, the detector was positioned at a scattering angle of $32^\circ$, and the angular acceptance of the \Hensf was $\pm4^\circ$.
+Therefore, the nominal minimum scattering angle in this configuration was approximately $28^\circ$, corresponding to $Q_{\mathrm{min}} \simeq 1.29\ \text{\AA}^{-1}$ at 14.7 meV.
+We have added this information to Section 2.1 of the revised manuscript.
+    }
+[Revised version: Section 2.1, page 6.]\\
+In the present configuration, the nominal minimum scattering angle accessible for polarization analysis was approximately $28^\circ$, corresponding to $Q_{\mathrm{min}} \simeq 1.29\ \text{\AA}^{-1}$ at 14.7 meV.
+
+
+\subsection*{Other minor comment 3}
+\comment{In section 2.2, the authors state that ``The cells were exchanged every two or three days.'' It would be useful to clarify the criteria for replacing a \He NSF. Is the decision based on neutron transmission, the instrumental flipping ratio, or another performance metric?}
+\response{
+    The timing of the \He cell replacement was determined based on the \He polarization.
+    The cells were typically exchanged within two to three days, based on the monitored \He polarization, with a target lower limit of approximately 50\%.
+    We have clarified this criterion in Section 2.2 of the revised manuscript.
+    }
+[Revised version: Section 2.2 page 9.]\\
+The cells were typically exchanged within two to three days, based on the monitored \He polarization, with a target lower limit of approximately 50\%.
+
+\subsection*{Other minor comment 4}
+\comment{In Figure 2 caption, the statement ``A radio-frequency (RF) coil is used to flip the \He polarization'' may be confusing. It would be more precise to state that ``adiabatic fast passage NMR is used to flip the \He polarization.''}
+\response{We have revised the Figure 2 caption to use the more precise wording suggested by the reviewer.}
+[Revised version: Section 2, page 8, Fig.~2 caption.]\\
+
+\subsection*{Other minor comment 5}
+\comment{In line 225, replace ``walls'' with ``windows'' in the sentence ``the glass walls of the \He cell \ldots''.}
+\response{We have replaced ``walls'' with ``windows'' in the indicated sentence.}
+[Revised version: Section 4.1, page 13.]\\
+
+
+\end{document}
