@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.8)  26 NOV 2026 13:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.11.8)  26 NOV 2026 14:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -777,10 +777,10 @@ Package rerunfilecheck Info: File `iucr_main_revised_v2.out' has not changed.
 (rerunfilecheck)             Checksum: 0D88AAEA944F6BBA8C98CCD3C6C8844A;2141.
  ) 
 Here is how much of TeX's memory you used:
- 23692 strings out of 474116
- 445828 string characters out of 5743682
+ 23693 strings out of 474116
+ 445839 string characters out of 5743682
  1945187 words of memory out of 5000000
- 45553 multiletter control sequences out of 15000+600000
+ 45554 multiletter control sequences out of 15000+600000
  580869 words of font info for 119 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,20n,101p,1716b,563s stack positions out of 10000i,1000n,20000p,200000b,200000s
