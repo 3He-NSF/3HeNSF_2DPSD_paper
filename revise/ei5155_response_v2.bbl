@@ -1,0 +1,1090 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{cao_demand_2019}{article}{}
+      \name{author}{11}{}{%
+        {{hash=72a8c75b9af8cfede1eb295f019ca951}{%
+           family={Cao},
+           familyi={C\bibinitperiod},
+           given={Huibo},
+           giveni={H\bibinitperiod}}}%
+        {{hash=b3e2afce024bd6a1bb95602bc6987ba0}{%
+           family={Chakoumakos},
+           familyi={C\bibinitperiod},
+           given={Bryan\bibnamedelima C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=51a313ffd31d6577145065847dc67f97}{%
+           family={Andrews},
+           familyi={A\bibinitperiod},
+           given={Katie\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=471c49dd15af676a5f58e1283eb635ee}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=86251c768f6b11563dd7de62e478b126}{%
+           family={Riedel},
+           familyi={R\bibinitperiod},
+           given={Richard\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=8cb4a0da1dd1d3988044adddee77a66b}{%
+           family={Hodges},
+           familyi={H\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod}}}%
+        {{hash=1b6c604eb14605bce25beec0767a0cdd}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Wenduo},
+           giveni={W\bibinitperiod}}}%
+        {{hash=d5e07111fa6b32ef12d52ad79744976e}{%
+           family={Gregory},
+           familyi={G\bibinitperiod},
+           given={Ray},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a047912b2a195c4185ae59a609c27215}{%
+           family={Haberl},
+           familyi={H\bibinitperiod},
+           given={Bianca},
+           giveni={B\bibinitperiod}}}%
+        {{hash=5af80baf36345030a42ce1a2ac8ce6c6}{%
+           family={Molaison},
+           familyi={M\bibinitperiod},
+           given={Jamie},
+           giveni={J\bibinitperiod}}}%
+        {{hash=86c68445e4d86da306e73473aa720592}{%
+           family={Lynn},
+           familyi={L\bibinitperiod},
+           given={Gary\bibnamedelima W.},
+           giveni={G\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Multidisciplinary Digital Publishing Institute}%
+      }
+      \strng{namehash}{1610518f0b7dfe543c36649fa0946e66}
+      \strng{fullhash}{4252eb3a34c5d6efab86bf0353e8e132}
+      \strng{bibnamehash}{1610518f0b7dfe543c36649fa0946e66}
+      \strng{authorbibnamehash}{1610518f0b7dfe543c36649fa0946e66}
+      \strng{authornamehash}{1610518f0b7dfe543c36649fa0946e66}
+      \strng{authorfullhash}{4252eb3a34c5d6efab86bf0353e8e132}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A two-dimensional (2D) Anger camera detector has been used at the HB-3A four-circle single-crystal neutron diffractometer at the High Flux Isotope Reactor (HFIR) since 2013. The 2D detector has enabled the capabilities of measuring sub-mm crystals and spin density maps, enhanced the efficiency of data collection and phase transition detection, and improved the signal-to-noise ratio. Recently, the HB-3A four-circle diffractometer has been undergoing a detector upgrade towards a much larger area, magnetic-field-insensitive, Anger camera detector. The instrument will become capable of doing single-crystal neutron diffraction under ultra-low temperatures (50 mK), magnetic fields (up to 8 T), electric fields (up to 11 kV/mm), and hydrostatic high pressures (up to 45 GPa). Furthermore, half-polarized neutron diffraction is also available to measure weak ferromagnetism and local site magnetic susceptibilities. With the new high-resolution 2D detector, the four-circle diffractometer has become more powerful for studying magnetic materials under extreme sample environment conditions; hence, it has been given a new name: DEMAND.}
+      \field{issn}{2073-4352}
+      \field{journaltitle}{Crystals}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{{DEMAND}, a {Dimensional} {Extreme} {Magnetic} {Neutron} {Diffractometer} at the {High} {Flux} {Isotope} {Reactor}}
+      \field{urlday}{18}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \field{pages}{5}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/cryst9010005
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/takahashishingo/Zotero/storage/YMCWVDUQ/Cao et al. - 2019 - DEMAND, a Dimensional Extreme Magnetic Neutron Diffractometer at the High Flux Isotope Reactor.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2073-4352/9/1/5
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2073-4352/9/1/5
+      \endverb
+    \endentry
+    \entry{cassella_polarization_2019}{article}{}
+      \name{author}{10}{}{%
+        {{hash=308152a58ce5a7b4394e26347e35efd1}{%
+           family={Cassella},
+           familyi={C\bibinitperiod},
+           given={G},
+           giveni={G\bibinitperiod}}}%
+        {{hash=3e8396cbc112b3cee29eeee6a2e99649}{%
+           family={Stewart},
+           familyi={S\bibinitperiod},
+           given={J\bibnamedelima R},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=1e3376780686be33ab3ff6c09026a982}{%
+           family={Paternò},
+           familyi={P\bibinitperiod},
+           given={G\bibnamedelima M},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=c0d371ba8abb653b0f122bb137d0a848}{%
+           family={García\bibnamedelima Sakai},
+           familyi={G\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={V},
+           giveni={V\bibinitperiod}}}%
+        {{hash=6d776c15587199124d53616121fd280e}{%
+           family={Devonport},
+           familyi={D\bibinitperiod},
+           given={M},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c2cea2c3b5850339974e74679b7452f1}{%
+           family={Galsworthy},
+           familyi={G\bibinitperiod},
+           given={P\bibnamedelima J},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=f07d3cf5e5ff844710e6b04e402470aa}{%
+           family={Bewley},
+           familyi={B\bibinitperiod},
+           given={R\bibnamedelima I},
+           giveni={R\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=9deb52fb12612b851a57d6c482459d63}{%
+           family={Voneshen},
+           familyi={V\bibinitperiod},
+           given={D\bibnamedelima J},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=7b95774c701e004d946ca09fcd5d3309}{%
+           family={Raspino},
+           familyi={R\bibinitperiod},
+           given={D},
+           giveni={D\bibinitperiod}}}%
+        {{hash=a5d4f97e1929475fbe294e670641df00}{%
+           family={Nilsen},
+           familyi={N\bibinitperiod},
+           given={G\bibnamedelima J},
+           giveni={G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{882e21f7413ee48e4d2f3dd1c24c2e2c}
+      \strng{fullhash}{636777d229395b19f77d6da26803d231}
+      \strng{bibnamehash}{882e21f7413ee48e4d2f3dd1c24c2e2c}
+      \strng{authorbibnamehash}{882e21f7413ee48e4d2f3dd1c24c2e2c}
+      \strng{authornamehash}{882e21f7413ee48e4d2f3dd1c24c2e2c}
+      \strng{authorfullhash}{636777d229395b19f77d6da26803d231}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{We report on the design and construction of a neutron polarization analyzer based on a 3He spin filter for the LET spectrometer at the ISIS facility. Its commissioning completes the uniaxial polarized mode of the instrument. Besides the 3He spin filter cell, the analyzer consists of a set of electromagnetic coils to provide a uniform magnetic field, and a collimator to eliminate background from the sample environment and analyzer infrastructure. The 3He cell is separated from the LET main tank vacuum by means of a gas tank, which permits rapid cell changeovers and guarantees safe operation. In addition to the analyzer hardware, software has been written to reduce and correct polarized data. The successful operation of the polarized mode was realized for the separation of coherent and incoherent dynamics in an organic solar cell polymer blend.}
+      \field{issn}{1742-6596}
+      \field{journaltitle}{Journal of Physics: Conference Series}
+      \field{month}{10}
+      \field{number}{1}
+      \field{shorttitle}{Polarization analysis on the {LET} cold neutron spectrometer using a {3He} spin-filter}
+      \field{title}{Polarization analysis on the {LET} cold neutron spectrometer using a {3He} spin-filter: first results}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{volume}{1316}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \field{pages}{012007}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1742-6596/1316/1/012007
+      \endverb
+      \verb{file}
+      \verb IOP Full Text PDF:/Users/takahashishingo/Zotero/storage/D6NSLUQF/Cassella et al. - 2019 - Polarization analysis on the LET cold neutron spectrometer using a 3He spin-filter first results.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{chen_neutron_2013}{article}{}
+      \name{author}{3}{}{%
+        {{hash=72f2e056b939efe82e214828ed30b014}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={W.\bibnamedelimi C.},
+           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=85797f46d59a62d0ce23437709a31292}{%
+           family={Erwin},
+           familyi={E\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=5f6381a047cc2f2a6e6d68fdb931b5a0}{%
+           family={Watson},
+           familyi={W\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{fullhash}{c4e33b82eefeaee98bfcf919d7701c7d}
+      \strng{bibnamehash}{c4e33b82eefeaee98bfcf919d7701c7d}
+      \strng{authorbibnamehash}{c4e33b82eefeaee98bfcf919d7701c7d}
+      \strng{authornamehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{authorfullhash}{c4e33b82eefeaee98bfcf919d7701c7d}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{3He neutron spin filters (NSF) have been widely used for polarized neutron instrumentation for worldwide neutron facilities. Here we report characterization of the two-dimensional neutron path variation of a 3He NSF when a large divergent, scattered neutron beam passes through the end windows of a cylindrical 3He cell. Path length variations of the transmission of the unpolarized neutrons through a 3He NSF and neutron polarization produced from a 3He NSF are characterized. We present a ray-tracing model to explain the path length variation and corresponding neutron transmission and neutron polarization variations, and compare the measured variations to those calculated from the model. Although the path length effect is not large, it should be corrected in the polarization efficiency correction software when a 3He NSF is used for SANS polarization analysis. The path length variation effect can be adopted to other types of neutron scattering spectrometers when using 3He NSFs.}
+      \field{issn}{1875-3892}
+      \field{journaltitle}{Physics Procedia}
+      \field{month}{1}
+      \field{series}{9th {International} {Conference} on {Polarised} {Neutrons} in {Condensed} {Matter} {Investigations}}
+      \field{title}{Neutron {Path} {Length} {Correction} of a {3He} {Spin} {Filter}}
+      \field{urlday}{17}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{42}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \field{pages}{163\bibrangedash 170}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.phpro.2013.03.191
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Full Text PDF:/Users/takahashishingo/Zotero/storage/T8PP5PJP/Chen et al. - 2013 - Neutron Path Length Correction of a 3He Spin Filter.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S1875389213002307
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S1875389213002307
+      \endverb
+    \endentry
+    \entry{chen_recent_2016}{article}{}
+      \name{author}{8}{}{%
+        {{hash=72f2e056b939efe82e214828ed30b014}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={W.C.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=fded7bb76ae15591dc8cb2289d319e07}{%
+           family={Gentile},
+           familyi={G\bibinitperiod},
+           given={T.R.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=896c7ab1fefa358148b746995b7dfa67}{%
+           family={Ye},
+           familyi={Y\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=c3da7913b6829e0c091c3bcd0e14cd35}{%
+           family={Kirchhoff},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5f6381a047cc2f2a6e6d68fdb931b5a0}{%
+           family={Watson},
+           familyi={W\bibinitperiod},
+           given={S.M.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0a49291d2d61ed21c07832fea63ca8b9}{%
+           family={Rodriguez-Rivera},
+           familyi={R\bibinithyphendelim R\bibinitperiod},
+           given={J.A.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=aa083d03c02d59d39b2afb509692d4f8}{%
+           family={Qiu},
+           familyi={Q\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=67e51d865c59015de92cb618cd00b217}{%
+           family={Broholm},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{fullhash}{017001571d3e4295d7796c8034d048c8}
+      \strng{bibnamehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{authorbibnamehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{authornamehash}{51ce3b75234a598ca747ac583dc3f009}
+      \strng{authorfullhash}{017001571d3e4295d7796c8034d048c8}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Wide-angle polarization analysis with polarized 3He based neutron spin filters (NSFs) has recently been employed on the Multi-Axis Crystal Spectrometer (MACS) at the National Institute of Standards and Technology Center for Neutron Research (NCNR). Over the past several years, the apparatus has undergone many upgrades to address the fundamental requirements for wide angle polarization analysis using spin exchange optical pumping based 3He NSFs. In this paper, we report substantial improvements in the on-beam-line performance of the apparatus and progress toward routine user capability. We discuss new standard samples used for 3He NSF characterization and the flipping ratio measurement on MACS. We further discuss the management of stray magnetic fields produced by operation of superconducting magnets on the MACS instrument, which can significantly reduce the 3He polarization relaxation time. Finally, we present the results of recent development of horseshoe-shaped wide angle cells.}
+      \field{issn}{1742-6596}
+      \field{journaltitle}{Journal of Physics: Conference Series}
+      \field{month}{9}
+      \field{number}{1}
+      \field{title}{Recent advancements of wide-angle polarization analysis with {3He} neutron spin filters}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{volume}{746}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \field{pages}{012016}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1742-6596/746/1/012016
+      \endverb
+      \verb{file}
+      \verb IOP Full Text PDF:/Users/takahashishingo/Zotero/storage/ZV36YWEE/Chen et al. - 2016 - Recent advancements of wide-angle polarization analysis with 3He neutron spin filters.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{fu_wide_2011}{article}{}
+      \name{author}{9}{}{%
+        {{hash=2c6916dda08914a77acd268b60f71040}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={C.\bibnamedelimi B.},
+           giveni={C\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=fded7bb76ae15591dc8cb2289d319e07}{%
+           family={Gentile},
+           familyi={G\bibinitperiod},
+           given={T.\bibnamedelimi R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=e793e015e9e1ef749c645ba9c745d7cd}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={G.\bibnamedelimi L.},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=72f2e056b939efe82e214828ed30b014}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={W.\bibnamedelimi C.},
+           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=85797f46d59a62d0ce23437709a31292}{%
+           family={Erwin},
+           familyi={E\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=8f5cb08729b925e6d9be46c7d21a67f3}{%
+           family={Watson},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=67e51d865c59015de92cb618cd00b217}{%
+           family={Broholm},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=0a49291d2d61ed21c07832fea63ca8b9}{%
+           family={Rodriguez-Rivera},
+           familyi={R\bibinithyphendelim R\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=0be7d7139cb73ca3f1c562c9e4c492fb}{%
+           family={Scherschligt},
+           familyi={S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{a1f5538538f34e6a48de62e380755377}
+      \strng{fullhash}{ad8da8922611557298a43ac9e63023d4}
+      \strng{bibnamehash}{a1f5538538f34e6a48de62e380755377}
+      \strng{authorbibnamehash}{a1f5538538f34e6a48de62e380755377}
+      \strng{authornamehash}{a1f5538538f34e6a48de62e380755377}
+      \strng{authorfullhash}{ad8da8922611557298a43ac9e63023d4}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Polarized 3He neutron spin filters can operate over a wide neutron energy range and provide a large angular acceptance. A compact 3He neutron spin filter system has been developed for the Multi-Axis Crystal Spectrometer at the National Institute of Standards and Technology (NIST) Center for Neutron Research. Sealed 3He cells, polarized by spin-exchange optical pumping, are used as polarizer and analyzer. The polarization of the neutrons incident on the sample is inverted by flipping the polarization of the 3He gas in the polarizer, with only a small effect on the analyzer cells. The cell fabrication process, 3He spin flipper, and the holding magnetic field are discussed and we present the results of a first on-linetest.}
+      \field{issn}{0921-4526}
+      \field{journaltitle}{Physica B: Condensed Matter}
+      \field{month}{6}
+      \field{number}{12}
+      \field{series}{Proceedings of the 8th {International} {Workshop} on {Polarised} {Neutrons} for {Condensed} {Matter} {Investigation}}
+      \field{title}{A wide angle neutron spin filter system using polarized {3He}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{volume}{406}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \field{pages}{2419\bibrangedash 2423}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1016/j.physb.2010.10.002
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Full Text PDF:/Users/takahashishingo/Zotero/storage/FHQSN7PU/Fu et al. - 2011 - A wide angle neutron spin filter system using polarized 3He.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{fu2026high}{article}{}
+      \name{author}{8}{}{%
+        {{hash=8e8957853b5e0d1b6e2296c3320c1448}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={S},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6026ccfc90df3a5fa9c8628348d98cc0}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={F},
+           giveni={F\bibinitperiod}}}%
+        {{hash=014767f32129d0f05bf861d546d88a16}{%
+           family={Pierce},
+           familyi={P\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=00d32240099f03155c760f582c4f2151}{%
+           family={Giuliano},
+           familyi={G\bibinitperiod},
+           given={D},
+           giveni={D\bibinitperiod}}}%
+        {{hash=21d9596c186356b1655555d9ffda0a9b}{%
+           family={Bolton},
+           familyi={B\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e128d26eaa804a0668642fe0962e456e}{%
+           family={Leiner},
+           familyi={L\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=f96fd7fadb3fc9b026440b362b919966}{%
+           family={Myles},
+           familyi={M\bibinitperiod},
+           given={D},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2a64771aee5f9d82f63ef7bf9159c3f7}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={C},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AIP Publishing}%
+      }
+      \strng{namehash}{94a5839ea1bd80c22ad75854bbf18365}
+      \strng{fullhash}{613ba9e53892260bae09d3db48ec8821}
+      \strng{bibnamehash}{94a5839ea1bd80c22ad75854bbf18365}
+      \strng{authorbibnamehash}{94a5839ea1bd80c22ad75854bbf18365}
+      \strng{authornamehash}{94a5839ea1bd80c22ad75854bbf18365}
+      \strng{authorfullhash}{613ba9e53892260bae09d3db48ec8821}
+      \field{extraname}{2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{number}{7}
+      \field{title}{A high-efficiency cryogenic neutron spin flipper for IMAGINE-X at the high flux isotope reactor}
+      \field{volume}{97}
+      \field{year}{2026}
+    \endentry
+    \entry{ino_compact_2012}{article}{}
+      \name{author}{11}{}{%
+        {{hash=2ba9172c5754b75853bb8293a4a1b78e}{%
+           family={Ino},
+           familyi={I\bibinitperiod},
+           given={Takashi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=ea51318bf7c30ba8b045a13f43231ad5}{%
+           family={Arimoto},
+           familyi={A\bibinitperiod},
+           given={Yasushi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=6aa0489aeed1e870e75d718c175a53f9}{%
+           family={Shimizu},
+           familyi={S\bibinitperiod},
+           given={Hirohiko\bibnamedelima M},
+           giveni={H\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=d13f291e27bf8b2ea0d2bd5ad472378b}{%
+           family={Sakaguchi},
+           familyi={S\bibinitperiod},
+           given={Yoshifumi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=121e2cc273a22ba9c282b13825dc77a6}{%
+           family={Sakai},
+           familyi={S\bibinitperiod},
+           given={Kenji},
+           giveni={K\bibinitperiod}}}%
+        {{hash=6c4d128d03b2b853cd0d2b02f2059176}{%
+           family={Kira},
+           familyi={K\bibinitperiod},
+           given={Hiroshi},
+           giveni={H\bibinitperiod}}}%
+        {{hash=3f569fd9b857971247d86c6c88f3405f}{%
+           family={Shinohara},
+           familyi={S\bibinitperiod},
+           given={Takenao},
+           giveni={T\bibinitperiod}}}%
+        {{hash=b7772ea3bcd3483f55837a963207c438}{%
+           family={Oku},
+           familyi={O\bibinitperiod},
+           given={Takayuki},
+           giveni={T\bibinitperiod}}}%
+        {{hash=b86509943eaac53c77aa0fb89555e6a4}{%
+           family={Suzuki},
+           familyi={S\bibinitperiod},
+           given={Jun-ichi},
+           giveni={J\bibinithyphendelim i\bibinitperiod}}}%
+        {{hash=55e5e6fde74afe350289ab6824e1b764}{%
+           family={Kakurai},
+           familyi={K\bibinitperiod},
+           given={Kazuhisa},
+           giveni={K\bibinitperiod}}}%
+        {{hash=65d5680897bc2b0c3e914db3a8db922b}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Lieh-Jeng},
+           giveni={L\bibinithyphendelim J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{b40687b41cd2f59c11d0346fc89454da}
+      \strng{fullhash}{cb6e4703e29bdca056b1ce76a6900bf1}
+      \strng{bibnamehash}{b40687b41cd2f59c11d0346fc89454da}
+      \strng{authorbibnamehash}{b40687b41cd2f59c11d0346fc89454da}
+      \strng{authornamehash}{b40687b41cd2f59c11d0346fc89454da}
+      \strng{authorfullhash}{cb6e4703e29bdca056b1ce76a6900bf1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We developed AFP NMR in an aluminum container for polarized noble gas nuclei. The radio frequency magnetic field inside the aluminum container was designed from computer simulations. The polarization loss by the AFP spin flip of 3He was measured to be as low as 3.8×10−4. With this technique, a compact in-situ polarizing 3He neutron spin filter with AFP NMR is demonstrated.}
+      \field{issn}{1742-6596}
+      \field{journaltitle}{Journal of Physics: Conference Series}
+      \field{month}{2}
+      \field{number}{1}
+      \field{title}{A compact {SEOP} {3He} neutron spin filter with {AFP} {NMR}}
+      \field{urlday}{5}
+      \field{urlmonth}{6}
+      \field{urlyear}{2026}
+      \field{volume}{340}
+      \field{year}{2012}
+      \field{urldateera}{ce}
+      \field{pages}{012006}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1742-6596/340/1/012006
+      \endverb
+      \verb{file}
+      \verb IOP Full Text PDF:/Users/takahashishingo/Zotero/storage/WEAWRBXC/Ino et al. - 2012 - A compact SEOP 3He neutron spin filter with AFP NMR.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{li_poplar_2026}{article}{}
+      \name{author}{8}{}{%
+        {{hash=41baef78467b8a144a85b707708a6489}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Fankang},
+           giveni={F\bibinitperiod}}}%
+        {{hash=65c57d79029c368fd15e69664ac57ea5}{%
+           family={Burrage},
+           familyi={B\bibinitperiod},
+           given={Kaleb},
+           giveni={K\bibinitperiod}}}%
+        {{hash=cb550a145b27c55a56001120c672da49}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3709268ea824509bc38bb38694995051}{%
+           family={Giuliano},
+           familyi={G\bibinitperiod},
+           given={Dominic},
+           giveni={D\bibinitperiod}}}%
+        {{hash=56c2b5087592e932bcd9be60c3d69dfa}{%
+           family={Diaz},
+           familyi={D\bibinitperiod},
+           given={Arturo},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e3f0dc1c62dc20c0b7e8dfa59c4e17c8}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod}}}%
+        {{hash=c2dee0640e52ef1ad911b3f4b8af9a1d}{%
+           family={Kyle},
+           familyi={K\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod}}}%
+        {{hash=66d494d3f6f82585e51d8664d402b776}{%
+           family={Crow},
+           familyi={C\bibinitperiod},
+           given={Lowell},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{6d32774cda263abd548b32b1d6b338d7}
+      \strng{fullhash}{ea8499a6a82f0936dd215bca41794897}
+      \strng{bibnamehash}{6d32774cda263abd548b32b1d6b338d7}
+      \strng{authorbibnamehash}{6d32774cda263abd548b32b1d6b338d7}
+      \strng{authornamehash}{6d32774cda263abd548b32b1d6b338d7}
+      \strng{authorfullhash}{ea8499a6a82f0936dd215bca41794897}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A thermal neutron development beamline equipped with a Si monochromator has been commissioned at the HB-2D beam port of the High Flux Isotope Reactor at Oak Ridge National Laboratory. This instrument is dedicated to the development of neutron scattering methods and instrumentation, serving as a complement to the cold neutron development beamline CG-4B at the cold guide hall. Two incident wavelengths are available, 2.43 and 1.72 Å, with a flux of 1.75 and 1.28  ×105  n/(cm2 s), respectively. The instrument can be operated either in high-resolution or high-intensity mode through the horizontal bending of the monochromator. As the bending increases, the incident flux on the sample increases as a result of the additional lattice strain induced in the silicon wafers. With its mission centered on advancing neutron scattering instrumentation, the beamline has been named POPLAR, an acronym for polarized neutron development beamline for polarization analysis and Larmor labeling techniques.}
+      \field{issn}{2329-7778}
+      \field{journaltitle}{Structural Dynamics}
+      \field{month}{3}
+      \field{number}{2}
+      \field{shorttitle}{Poplar}
+      \field{title}{Poplar: {A} polarized neutron development beamline for polarization analysis and {Larmor} labeling techniques}
+      \field{urlday}{18}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{13}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \field{pages}{024301}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1063/4.0000783
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/takahashishingo/Zotero/storage/NVPFC2TM/Li et al. - 2026 - Poplar A polarized neutron development beamline for polarization analysis and Larmor labeling techn.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1063/4.0000783
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1063/4.0000783
+      \endverb
+    \endentry
+    \entry{nilsen_polarisation_2017}{article}{}
+      \name{author}{8}{}{%
+        {{hash=a5d4f97e1929475fbe294e670641df00}{%
+           family={Nilsen},
+           familyi={N\bibinitperiod},
+           given={G\bibnamedelima J},
+           giveni={G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=2b404aeadcbee20b8f6ef3a3ce0fe24a}{%
+           family={Košata},
+           familyi={K\bibinitperiod},
+           given={J},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6d776c15587199124d53616121fd280e}{%
+           family={Devonport},
+           familyi={D\bibinitperiod},
+           given={M},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6515aedf1f2c81f2f17f181edfa657f4}{%
+           family={Galsworthy},
+           familyi={G\bibinitperiod},
+           given={P},
+           giveni={P\bibinitperiod}}}%
+        {{hash=f07d3cf5e5ff844710e6b04e402470aa}{%
+           family={Bewley},
+           familyi={B\bibinitperiod},
+           given={R\bibnamedelima I},
+           giveni={R\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=9deb52fb12612b851a57d6c482459d63}{%
+           family={Voneshen},
+           familyi={V\bibinitperiod},
+           given={D\bibnamedelima J},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=3e5f66fa6400e9c07c3deb297035ca37}{%
+           family={Dalgliesh},
+           familyi={D\bibinitperiod},
+           given={R},
+           giveni={R\bibinitperiod}}}%
+        {{hash=3e8396cbc112b3cee29eeee6a2e99649}{%
+           family={Stewart},
+           familyi={S\bibinitperiod},
+           given={J\bibnamedelima R},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{48c4a0ce12714a6162cc98309fba09b2}
+      \strng{fullhash}{510bdf77bf25e92168d3638ab5ce241e}
+      \strng{bibnamehash}{48c4a0ce12714a6162cc98309fba09b2}
+      \strng{authorbibnamehash}{48c4a0ce12714a6162cc98309fba09b2}
+      \strng{authornamehash}{48c4a0ce12714a6162cc98309fba09b2}
+      \strng{authorfullhash}{510bdf77bf25e92168d3638ab5ce241e}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We present a design for implementing uniaxial polarisation analysis on the LET cold neutron time-of-flight spectrometer, installed on the second target station at ISIS. The polarised neutron beam is to be produced by a transmission-based supermirror polariser with the polarising mirrors arranged in a “double-V” formation. This will be followed by a Mezei-type precession coil spin flipper, selected for its small spatial requirements, as well as a permanent magnet guide field to transport the beam polarisation to the sample position. The sample area will contain a set of holding field coils, whose purpose is to produce a highly homogenous magnetic field for the wide-angle 3He analyser cell. To facilitate fast cell changes and reduce the risk of cell failure, we intend to separate the cell and cryostat from the vacuum of the sample tank by installing both in a vessel at atmospheric pressure. When the instrument upgrade is complete, the performance of LET is expected to be commensurate with existing and planned polarised cold neutron spectrometers at other sources. Finally, we discuss the implications of performing uniaxial polarisation analysis only, and identify quasi-elastic neutron scattering (QENS) on ionic conducting materials as an interesting area to apply the technique.}
+      \field{issn}{1742-6596}
+      \field{journaltitle}{Journal of Physics: Conference Series}
+      \field{month}{6}
+      \field{number}{1}
+      \field{title}{Polarisation analysis on the {LET} time-of-flight spectrometer}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{volume}{862}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \field{pages}{012019}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1742-6596/862/1/012019
+      \endverb
+      \verb{file}
+      \verb IOP Full Text PDF:/Users/takahashishingo/Zotero/storage/NU8GXAYP/Nilsen et al. - 2017 - Polarisation analysis on the LET time-of-flight spectrometer.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{singh_transition_2023}{article}{}
+      \name{author}{16}{}{%
+        {{hash=49d7771064d156ab5a740922c11e64d6}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Deepak},
+           giveni={D\bibinitperiod}}}%
+        {{hash=8248ab6cda9a2439f54e8322e64fa3d1}{%
+           family={Fujishiro},
+           familyi={F\bibinitperiod},
+           given={Yukako},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=0b588db1b1340250c29b42f965edb551}{%
+           family={Hayami},
+           familyi={H\bibinitperiod},
+           given={Satoru},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0a9851697975e4a462aceaeca1309a1d}{%
+           family={Moody},
+           familyi={M\bibinitperiod},
+           given={Samuel\bibnamedelima H.},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=dbacff188d96dca385a6f9c8083f4af4}{%
+           family={Nomoto},
+           familyi={N\bibinitperiod},
+           given={Takuya},
+           giveni={T\bibinitperiod}}}%
+        {{hash=2b132ef4f8bdc2740a6d3fc8db336ddc}{%
+           family={Baral},
+           familyi={B\bibinitperiod},
+           given={Priya\bibnamedelima R.},
+           giveni={P\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=db7105bd39b17ce13c182a2de55d5c08}{%
+           family={Ukleev},
+           familyi={U\bibinitperiod},
+           given={Victor},
+           giveni={V\bibinitperiod}}}%
+        {{hash=274f833da553f15eb71f301617dffe76}{%
+           family={Cubitt},
+           familyi={C\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=10e3cd73fc620f89c000b846bc3633de}{%
+           family={Steinke},
+           familyi={S\bibinitperiod},
+           given={Nina-Juliane},
+           giveni={N\bibinithyphendelim J\bibinitperiod}}}%
+        {{hash=d96c79f14869c3bfda8c8e9c66107509}{%
+           family={Gawryluk},
+           familyi={G\bibinitperiod},
+           given={Dariusz\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=b5010eb653468ae1648fad3068a1966b}{%
+           family={Pomjakushina},
+           familyi={P\bibinitperiod},
+           given={Ekaterina},
+           giveni={E\bibinitperiod}}}%
+        {{hash=64a4c1c01446b1722ee6f9335968201d}{%
+           family={Ōnuki},
+           familyi={Ō\bibinitperiod},
+           given={Yoshichika},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=65f88bc7e50377682ecc93d607dca9f3}{%
+           family={Arita},
+           familyi={A\bibinitperiod},
+           given={Ryotaro},
+           giveni={R\bibinitperiod}}}%
+        {{hash=e44f7c42ea91aab567a98bd7c7c21544}{%
+           family={Tokura},
+           familyi={T\bibinitperiod},
+           given={Yoshinori},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=6eff0d83145c58ec665c8a274d76c517}{%
+           family={Kanazawa},
+           familyi={K\bibinitperiod},
+           given={Naoya},
+           giveni={N\bibinitperiod}}}%
+        {{hash=64062b55892921f10f7743f556d56a7c}{%
+           family={White},
+           familyi={W\bibinitperiod},
+           given={Jonathan\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group}%
+      }
+      \strng{namehash}{89fb8b347158fb5d22632f262da52ca3}
+      \strng{fullhash}{a5632db7e2007c66cc408f5b031dae5a}
+      \strng{bibnamehash}{89fb8b347158fb5d22632f262da52ca3}
+      \strng{authorbibnamehash}{89fb8b347158fb5d22632f262da52ca3}
+      \strng{authornamehash}{89fb8b347158fb5d22632f262da52ca3}
+      \strng{authorfullhash}{a5632db7e2007c66cc408f5b031dae5a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Magnetic skyrmions, topological vortex-like spin textures, garner significant interest due to their unique properties and potential applications in nanotechnology. While they typically form a hexagonal crystal with distinct internal magnetisation textures known as Bloch- or Néel-type, recent theories suggest the possibility for direct transitions between skyrmion crystals of different lattice structures and internal textures. To date however, experimental evidence for these potentially useful phenomena have remained scarce. Here, we discover the polar tetragonal magnet EuNiGe3 to host two hybrid skyrmion phases, each with distinct internal textures characterised by anisotropic combinations of Bloch- and Néel-type windings. Variation of the magnetic field drives a direct transition between the two phases, with the modification of the hybrid texture concomitant with a hexagonal-to-square skyrmion crystal transformation. We explain these observations with a theory that includes the key ingredients of momentum-resolved Ruderman–Kittel–Kasuya–Yosida and Dzyaloshinskii-Moriya interactions that compete at the observed low symmetry magnetic skyrmion crystal wavevectors. Our findings underscore the potential of polar magnets with rich interaction schemes as promising for discovering new topological magnetic phases.}
+      \field{issn}{2041-1723}
+      \field{journaltitle}{Nat Commun}
+      \field{month}{12}
+      \field{number}{1}
+      \field{title}{Transition between distinct hybrid skyrmion textures through their hexagonal-to-square crystal transformation in a polar magnet}
+      \field{urlday}{27}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{volume}{14}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \field{pages}{8050}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41467-023-43814-x
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/takahashishingo/Zotero/storage/9LPCFSW2/Singh et al. - 2023 - Transition between distinct hybrid skyrmion textures through their hexagonal-to-square crystal trans.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{ye_wide_2013}{article}{}
+      \name{author}{14}{}{%
+        {{hash=896c7ab1fefa358148b746995b7dfa67}{%
+           family={Ye},
+           familyi={Y\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=fded7bb76ae15591dc8cb2289d319e07}{%
+           family={Gentile},
+           familyi={G\bibinitperiod},
+           given={T.\bibnamedelimi R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=fba14484c0de15296dc39f63583e6497}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=67e51d865c59015de92cb618cd00b217}{%
+           family={Broholm},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=72f2e056b939efe82e214828ed30b014}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={W.\bibnamedelimi C.},
+           giveni={W\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=40741346dcc076b7e92d1219fe33709c}{%
+           family={DeLand},
+           familyi={D\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=67fda01c52e01f3e839e22f5afac131e}{%
+           family={Erwin},
+           familyi={E\bibinitperiod},
+           given={R.\bibnamedelimi W.},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=2c6916dda08914a77acd268b60f71040}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={C.\bibnamedelimi B.},
+           giveni={C\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=5faa96c74ca5b67cfa02b0a392779192}{%
+           family={Fuller},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c3da7913b6829e0c091c3bcd0e14cd35}{%
+           family={Kirchhoff},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0a49291d2d61ed21c07832fea63ca8b9}{%
+           family={Rodriguez-Rivera},
+           familyi={R\bibinithyphendelim R\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=6ea2ed12b4b58a7bef9787867a4260fd}{%
+           family={Thampy},
+           familyi={T\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=e35b72594378a1356b6ccf53aec8a722}{%
+           family={Walker},
+           familyi={W\bibinitperiod},
+           given={T.\bibnamedelimi G.},
+           giveni={T\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=8f5cb08729b925e6d9be46c7d21a67f3}{%
+           family={Watson},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d8f009d2b169eee61773cd63565673bf}
+      \strng{fullhash}{3ded2e3d115e501d32b79b726e647ed9}
+      \strng{bibnamehash}{d8f009d2b169eee61773cd63565673bf}
+      \strng{authorbibnamehash}{d8f009d2b169eee61773cd63565673bf}
+      \strng{authornamehash}{d8f009d2b169eee61773cd63565673bf}
+      \strng{authorfullhash}{3ded2e3d115e501d32b79b726e647ed9}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We report substantial improvements in a compact wide angle neutron spin filter system that was recently employed on the Multi- Axis Crystal Spectrometer at the Center for Neutron Research at the U.S. National Institute of Standards and Technology. The apparatus consists of a cylindrical 3He polarizer cell and wide-angle 3He analyzer cells, a vertical solenoid to provide a uniform magnetic field, and a shielded radio-frequency solenoid for the polarizer cell. Nuclear magnetic resonance is employed to reverse the polarization in the polarizer cell and monitor the 3He polarization in all cells. The first experiment using this apparatus was carried out with cylindrical analyzer cells with limited angular coverage due to low polarizations in fused quartz cells. We present results for aluminosilicate glass analyzer cells that cover 110 ∘ and have long relaxation times (100h to 400h). Using two 100W diode bars spectrally narrowed with chirped volume Bragg gratings, we have obtained 65\% - 80\% 3He polarization in these cells. The 3He polarization has been measured by neutron transmission and electron paramagnetic resonance. Additional progress includes an improved holding field solenoid and decreased spin-flip losses.}
+      \field{issn}{1875-3892}
+      \field{journaltitle}{Physics Procedia}
+      \field{month}{1}
+      \field{series}{9th {International} {Conference} on {Polarised} {Neutrons} in {Condensed} {Matter} {Investigations}}
+      \field{title}{Wide {Angle} {Polarization} {Analysis} with {Neutron} {Spin} {Filters}}
+      \field{urlday}{31}
+      \field{urlmonth}{8}
+      \field{urlyear}{2026}
+      \field{volume}{42}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \field{pages}{206\bibrangedash 212}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/j.phpro.2013.03.197
+      \endverb
+      \verb{file}
+      \verb ScienceDirect Full Text PDF:/Users/takahashishingo/Zotero/storage/G4HXWDN7/Ye et al. - 2013 - Wide Angle Polarization Analysis with Neutron Spin Filters.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{zaliznyak_polarized_2017}{article}{}
+      \name{author}{10}{}{%
+        {{hash=95800eb77e5ccd05953e73f65d170fec}{%
+           family={Zaliznyak},
+           familyi={Z\bibinitperiod},
+           given={Igor\bibnamedelima A},
+           giveni={I\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=f258d716daf2821d4a1d7f813666a677}{%
+           family={Savici},
+           familyi={S\bibinitperiod},
+           given={Andrei\bibnamedelima T.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=99dae17c65262b0a7cd14e5031ea2a1f}{%
+           family={Ovidiu\bibnamedelima Garlea},
+           familyi={O\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=44acc2c2942c6eef70028fc53e062206}{%
+           family={Winn},
+           familyi={W\bibinitperiod},
+           given={Barry},
+           giveni={B\bibinitperiod}}}%
+        {{hash=7758c4311edf07de2bc2625b044910b3}{%
+           family={Filges},
+           familyi={F\bibinitperiod},
+           given={Uwe},
+           giveni={U\bibinitperiod}}}%
+        {{hash=172af76780b13ae2571a8d264072a72f}{%
+           family={Schneeloch},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+        {{hash=10197e9bce741ed003f960473281d1cc}{%
+           family={Tranquada},
+           familyi={T\bibinitperiod},
+           given={John\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=67df4acd776bc6ef0beac7137e55ef8d}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Genda},
+           giveni={G\bibinitperiod}}}%
+        {{hash=f60a02f832bc7fbe90ec10b943f798a9}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Aifeng},
+           giveni={A\bibinitperiod}}}%
+        {{hash=235651cc10870a9300e9e559881d6b36}{%
+           family={Petrovic},
+           familyi={P\bibinitperiod},
+           given={Cedomir},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{00752d175c8413391596666ac69019dd}
+      \strng{fullhash}{d7ccc48f61297e940556febe33efdcd4}
+      \strng{bibnamehash}{00752d175c8413391596666ac69019dd}
+      \strng{authorbibnamehash}{00752d175c8413391596666ac69019dd}
+      \strng{authornamehash}{00752d175c8413391596666ac69019dd}
+      \strng{authorfullhash}{d7ccc48f61297e940556febe33efdcd4}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{We describe some of the first polarized neutron scattering measurements performed at HYSPEC [1−4] spectrometer at the Spallation Neutron Source, Oak Ridge National Laboratory. We discuss details of the instrument setup and the experimental procedures in the mode with full polarization analysis. Examples of polarized neutron diffraction and polarized inelastic neutron data obtained on single crystal samples are presented.}
+      \field{issn}{1742-6596}
+      \field{journaltitle}{Journal of Physics: Conference Series}
+      \field{month}{6}
+      \field{number}{1}
+      \field{shorttitle}{Polarized neutron scattering on {HYSPEC}}
+      \field{title}{Polarized neutron scattering on {HYSPEC}: the {HYbrid} {SPECtrometer} at {SNS}}
+      \field{urlday}{24}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{volume}{862}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \field{pages}{012030}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1742-6596/862/1/012030
+      \endverb
+      \verb{file}
+      \verb IOP Full Text PDF:/Users/takahashishingo/Zotero/storage/2Z4C7SHX/Zaliznyak et al. - 2017 - Polarized neutron scattering on HYSPEC the HYbrid SPECtrometer at SNS.pdf:application/pdf
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

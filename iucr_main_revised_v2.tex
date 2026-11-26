@@ -68,13 +68,14 @@ We established a data reduction procedure that corrects for the effects of imper
 
 % TODO: Add at least five keywords after Abstract before submission.
 \begin{abstract}
+\label{abstract}
 Polarized neutron scattering has been widely used for studying magnetic orders in condensed matter.
 A typical setup for this technique is a triple-axis spectrometer with a ferromagnetic single-crystal monochromator and analyzer, which is suited for point-by-point measurements within the horizontal scattering plane.
 However, this setup cannot fully meet the demands of recent studies on complex magnetic orders with emergent cross-correlated phenomena.
 For instance, multiferroics, magnetic skyrmions, and other topologically nontrivial magnetic orders tend to have incommensurate magnetic modulation vectors running along various directions in reciprocal space, which cannot be captured by measurements restricted to the horizontal scattering plane.
 To overcome these limitations, we have developed an experimental setup combining a \He neutron spin filter (\Hensf) and a two-dimensional (2D) detector, which enables us to analyze the polarization of neutrons scattered away from the horizontal plane.
-The \Hensf~was operated in an \textit{ex-situ} configuration, where the \He polarization was generated in a separate apparatus and then transported to the beamline for the neutron measurements.
-The \He cell enables polarization analysis over an angular range of $\pm 4^{\circ}$, with an initial \He polarization of $0.81 \pm 0.05$ and a spin-relaxation time of $131.1 \pm 0.7$ h.
+The \Hensf~was operated in an \textit{ex-situ} configuration, in which the \He gas was polarized in a separate apparatus and the \He cell was then transported to the beamline for the neutron measurements.
+The \He cell enabled polarization analysis over an angular range of $\pm 4^{\circ}$, with an initial \He polarization of $0.81 \pm 0.05$ and a spin-relaxation time of $131.1 \pm 0.7$ h on the beamline.
 We also establish a data reduction procedure to convert the 2D intensity maps into three-dimensional intensity distributions in reciprocal space, correcting for the effect of imperfect \He polarization.
 This method is applied to single-crystal diffraction measurements on the multiferroic material \ce{Mn3WO6}, which exhibits complex incommensurate magnetic orders.
 We have successfully observed polarization-dependent intensities of out-of-plane incommensurate magnetic reflections, demonstrating the effectiveness of the present method for analyzing complex magnetic structures.
@@ -99,32 +100,22 @@ While this type of instrument has been widely used for studying magnetic structu
 In recent years, increasing attention has been paid to materials hosting complex incommensurate magnetic orders, such as spin-driven multiferroics, magnetic skyrmions and related topological magnetic orders~\cite{muhlbauer_skyrmion_2009,tokura_multiferroics_2014,kanazawa_direct_2020,fujishiro_topological_2019,kurumaji_electronic_2025}.
 In these systems, the magnetic moments are often arranged in noncollinear or noncoplanar configurations, which can give rise to emergent cross-correlated phenomena.
 To study these systems, it is necessary to measure magnetic satellite reflections corresponding to magnetic modulation wavevectors ($q$-vectors), which often run along various directions in reciprocal space.
-In conventional single-crystal neutron diffraction, out-of-plane reflections can be measured by rotating or tilting the sample to bring them into the scattering plane.
+In conventional single-crystal neutron diffraction, out-of-plane reflections can be measured by rotating or tilting the sample to bring them into the scattering plane.\label{rev:R2C2}
 In contrast, a two-dimensional (2D) detector enables simultaneous detection of reflections over a finite angular range, including those outside the scattering plane, without additional sample reorientation.
 Therefore, a 2D detector facilitates efficient exploration of three-dimensional reciprocal space.
 To realize polarization analysis in the measurements with a 2D detector, polarization devices with a large solid-angle coverage, such as \Hensf, are required.
 
 The combination of a \Hensf~and a 2D detector has been implemented in several small-angle neutron scattering (SANS) instruments and applied to studies of complex magnetic structures \cite{singh_transition_2023,takagi_multiple-q_2018}.
-However, their accessible reciprocal space region is generally limited to relatively low-$Q$.
+However, their accessible reciprocal space region is generally limited to relatively low-$Q$ region.
 To extend the accessible $Q$ range for polarization analysis to middle-$Q$ and high-$Q$ regions, it would be necessary to place a \Hensf~and a 2D detector at various scattering angles, as illustrated in Fig.~\ref{fig:introduction}(b).
-% Related developments in polarized neutron diffraction have been reported at several neutron facilities.
-% For single-crystal diffraction, POLI at MLZ~\cite{thoma_polarized_2018} and DEMAND at HFIR~\cite{cao_demand_2019} have polarization-analysis capabilities.
-% In particular, DEMAND combines a scintillator-based 2D detector with half-polarized neutron diffraction.
-% For powder diffraction, WOMBAT at ANSTO~\cite{lee_polarised_2016} and D1B at ILL~\cite{heil_large_2002} have employed \Hensf.
-% The latter uses a one-dimensional detector array covering a wide range of scattering angles in the horizontal plane.
-% For inelastic neutron scattering, \He neutron spin filters have been used in MACS at NIST~\cite{fu_wide_2011,ye_wide_2013,chen_recent_2016} and LET at ISIS~\cite{nilsen_polarisation_2017,cassella_polarization_2019}, which employ 1D and 2D detectors, respectively.
-% HYSPEC at ORNL also combines polarization analysis with 2D detection, but uses radial supermirror analyzers instead of \Hensf~\cite{zaliznyak_polarized_2017}.
-% Other developments include POPLAR at HFIR, a beamline dedicated to the development of polarized-neutron techniques~\cite{li_poplar_2026}, and IMAGINE-X at HFIR, where a cryogenic neutron spin flipper has been developed for polarized Laue diffraction~\cite{fu2026high}.
-% Nevertheless, quantitative demonstrations of polarization analysis of magnetic reflections outside the horizontal scattering plane using a \Hensf~analyzer and a 2D detector remain limited.
-% These developments highlight the importance of extending polarized neutron measurements to three-dimensional reciprocal space.
-Related instrumental concepts have already been reported at several neutron facilities, including POLI at MLZ~\cite{thoma_polarized_2018} and WOMBAT at ANSTO~\cite{lee_polarised_2016}.
+This concept has already been implemented at several neutron diffractometers, including POLI at MLZ~\cite{thoma_polarized_2018} and WOMBAT at ANSTO~\cite{lee_polarised_2016}.
 The \Hensf~has also been used in the two-axis diffractometer D1B at ILL~\cite{heil_large_2002}.
 This instrument has a one-dimensional (1D) detector array that covers a wide range of scattering angles in the horizontal plane and is dedicated to powder diffraction measurements.
-DEMAND at HFIR has a scintillator-based 2D detector and a polarized incident neutron beam~\cite{cao_demand_2019}.
+DEMAND at HFIR, ORNL has a scintillator-based 2D detector and a polarized incident neutron beam~\cite{cao_demand_2019}.\label{rev:R1C1}
 This enables measurements over a wide $Q$ range in a half-polarized mode, although the spin states of the scattered neutrons are not analyzed in this configuration.
-For inelastic neutron scattering, \He filters have been used at MACS (NIST)~\cite{fu_wide_2011,ye_wide_2013,chen_recent_2016} and LET (ISIS)~\cite{nilsen_polarisation_2017,cassella_polarization_2019}, which employ 1D and 2D detectors, respectively.
-HYSPEC at ORNL also combines polarization analysis with 2D detection but uses radial supermirror analyzers instead of a \Hensf~analyzer~\cite{zaliznyak_polarized_2017}.
-Other developments include POPLAR at HFIR~\cite{li_poplar_2026}, a beamline dedicated to the development of polarized-neutron techniques, and IMAGINE-X at HFIR~\cite{fu2026high}, where a cryogenic neutron spin flipper has been developed for polarized Laue diffraction.
+For inelastic neutron scattering, \He filters have been used on MACS at NIST~\cite{fu_wide_2011,ye_wide_2013,chen_recent_2016} and LET, ISIS~\cite{nilsen_polarisation_2017,cassella_polarization_2019}, which employ 1D and 2D detectors, respectively.
+HYSPEC at SNS in ORNL also combines polarization analysis with 2D detection but uses radial supermirror analyzers instead of a \Hensf~analyzer~\cite{zaliznyak_polarized_2017}.
+Polarized neutron beamlines at HFIR in ORNL, such as POPLAR~\cite{li_poplar_2026} and IMAGINE-X~\cite{fu2026high}, have also been developed.
 Nevertheless, quantitative demonstrations of polarization analysis of magnetic reflections outside the horizontal scattering plane using a \Hensf~analyzer and a 2D detector remain limited.
 These developments highlight the importance of extending polarized neutron measurements to three-dimensional reciprocal space.
 
@@ -235,7 +226,8 @@ The polarization of the alkali metal is then transferred to the \He nuclei via s
 The SEOP system used in this study was a modified version of the system developed for the polarized neutron spectrometer POLANO, installed at BL23 in MLF of J-PARC \cite{ino_development_2017}.
 Both the \Hensf~coil for polarization analysis shown in Fig.~\ref{fig:Setup} and that for the SEOP system were equipped with an AFP NMR system \cite{ino_compact_2012}.
 The AFP NMR system consisted of a radio-frequency (RF) coil for flipping the \He polarization and a pickup coil located at the bottom of the \He cell for monitoring the \He polarization.
-The RF coil used for polarization analysis was fabricated based on the design reported by Ino~\cite{ino_compact_2012}, who measured a \He polarization loss of $3.8\times10^{-4}$ per AFP flip.
+The RF coil used for polarization analysis was fabricated based on the design of Ino~\cite{ino_compact_2012}.\label{rev:R2C6}
+They reported a \He polarization loss of $3.8\times10^{-4}$ per AFP flip.
 In a preliminary test of our AFP system, the polarization loss was confirmed to be less than $5\times10^{-4}$ per flip.
 We employed AFP NMR because it allows us to reverse the \He polarization with a small polarization loss and monitor the \He polarization through the NMR signal.
 A conventional neutron spin flipper may be preferable for experiments requiring frequent polarization inversions.
@@ -249,7 +241,7 @@ After the \He polarization reached saturation, the \He cell was transported to t
 Neutron measurements were performed while the \He polarization relaxed, resulting in decreases in both the neutron polarization and transmission.
 Since the \He polarization decreased with time, two cells were used alternately.
 While one cell was used for polarized-neutron measurements, the other was polarized in the SEOP system.
-The cells were typically exchanged within two to three days, based on the monitored \He polarization, with a target lower limit of approximately 50\%.
+The cells were typically exchanged within two to three days, based on the monitored \He polarization, with a target lower limit of approximately 50\%.~\label{rev:R2Cm3}
 
 
 \section{Data reduction procedure including polarization correction}
@@ -268,10 +260,9 @@ The cells were typically exchanged within two to three days, based on the monito
 
 Figure~\ref{fig:procedure} shows the procedure for data acquisition, reduction, and polarization correction in the present study.
 At each sample rotation angle $\omega=\omega_n$, we measured a pair of 2D intensity maps corresponding to non-spin-flip and spin-flip scattering by flipping the \He polarization.
-The counting time before each polarization flip was 5 min for nuclear reflections and 20 min for magnetic reflections.
-Thus, the total counting time required to obtain both spin channels at each $\omega$ angle was 10 min and 40 min for nuclear and magnetic reflections, respectively, excluding the time required for polarization flipping and sample rotation.
-These counting times were selected based on the observed count rates, which depend on the sample size, scattering intensity, detector sensitivity, and other instrumental conditions.
-The sample rotation angle $\omega$ was scanned in steps of $0.1^\circ$ to cover the rocking curve of each reflection, which is typically 1 deg.
+The counting time before each polarization flip at each $\omega$ angle was 5 min for nuclear reflections and 20 min for magnetic reflections.\label{rev:R1C4}
+We repeated the measurements while changing the $\omega$ angle in steps of $0.1^\circ$.
+The scanning range of the $\omega$ angle was typically $1^\circ$ for a Bragg reflection.
 We denote the observed intensities measured with the \He nuclear polarization parallel and antiparallel to the neutron polarization produced by the Heusler polarizer as $I^{++}_\mathrm{obs}$ and $I^{+-}_\mathrm{obs}$, respectively.
 All intensity maps were normalized by the measurement time.
 
@@ -304,7 +295,7 @@ Instead, the parallel and antiparallel orientations of the \He polarization rela
 The quantities $T_p$ and $P_p$ were treated as time-independent, whereas $T_a(t)$ and $P_a(t)$ were time-dependent because of the relaxation of the \He nuclear polarization.
 $\mathrm{BG}(x_i,y_j)$ is the background intensity at the detector pixel $(x_i, y_j)$.
 In the present experiment, the background signals were mainly due to imperfect shielding of the detector and the neutron flight path.
-The environmental background included ambient radiation, electronic noise, and scattering from materials other than the sample, such as scattering of the direct neutron beam by air.
+The environmental background included ambient radiation, electronic noise, and scattering from materials other than the sample, such as scattering of the direct neutron beam by air.\label{rev:R2C12}
 Thus, we assumed that the background signals were independent of time, \He polarization, and the sample rotation angle $\omega$.
 We measured the $\mathrm{BG}(x_i,y_j)$ by setting the $\omega$ angle away from any Bragg reflections from the sample.
 % In the \textit{ex-situ} \Hensf, both the neutron polarization and transmission decrease with time as the \He polarization relaxes.
@@ -389,7 +380,7 @@ Here, the transmission term $T_\mathrm{cell}\exp(-\mathcal{O})$ is replaced by $
 Then, taking the ratio $\mathcal{I}^\mathrm{unpol}_\mathrm{obs}/\mathcal{I}^\mathrm{empty}_\mathrm{obs}$, the $\rho d$ values of the Kenji and Shimpachi cells were determined to be $18.5 \pm 0.5~\mathrm{amg\,cm}$ and $18.8 \pm 0.4~\mathrm{amg\,cm}$, respectively.
 Note that the amagat is a non-SI unit of the volumetric number density of an ideal gas at 0 $^{\circ}$C (273.15 K) and 1 atm (101.325 kPa), and one amagat is equivalent to $2.69\times 10^{19} /\textrm{cm}^3$.
 The $\rho d$ values determined here correspond to the neutron path lengths through the \He gas at the detector positions of the nuclear Bragg peaks.
-For flat cell windows, the path-length variation due to the angular acceptance of $\pm4^\circ$ is less than 0.25\%.
+For flat cell windows, the path-length variation due to the angular acceptance of $\pm4^\circ$ is less than 0.25\%.\label{rev:R2C9}
 However, the curvature of the glass windows can cause additional variations in the path length and thus affect the opacity~\cite{chen_neutron_2013}.
 These variations were not explicitly corrected, and the measured $\rho d$ values were used for all pixels in the present analysis.
 % Possible transmission variations due to changes in glass-window thickness were also not explicitly corrected.
@@ -410,7 +401,10 @@ From Eqs.~\ref{eq:int_obs_pp}, \ref{eq:int_obs_pm}, \ref{eq:transmission_3He}, a
 \end{align}
 %    When deriving this equation, we exploited the fact that the scattering cross section of the nuclear reflection contains only the non-spin-flip scattering component.
 We measured the nuclear Bragg reflection to estimate $P_\mathrm{He}(0)$ each time the cell was changed.
-For instance, the initial \He polarization of Shimpachi cell was determined to be $P_\mathrm{He}(0)=0.81\pm0.05$.
+For instance, the initial \He polarization of Shimpachi cell was determined to be $P_\mathrm{He}(0)=0.81\pm0.05$.\label{rev:R1C5-1}
+We note here that these integrated intensities could be affected by extinction effects.
+However, for nuclear reflections, the coherent nuclear scattering is independent of the neutron spin state, and the intensities measured with different \He spin states originate from the same nuclear structure factor, which is relevant to the extinction correction factor. %
+Therefore, the extinction correction factor cancels out in the intensity ratio used to evaluate the \He polarization shown in Eq.~(8).
 
 % We determined the $P_\mathrm{He}(0)$ by substituting the measured intensities into equation~\ref{eq:transmission_ratio}, right after exchanging the \He cell.
 We then measured the relaxation of the \He polarization by tracking the NMR signal of the \Hensf, which is proportional to the \He polarization.
@@ -448,9 +442,9 @@ The time evolutions of $T_a(t)$ and $P_a(t)$ were also obtained using Eqs.~\ref{
     \centering
     \includegraphics[width=\linewidth]{figure/Polarization_correction_v9.pdf}
     \caption{
-    (a) Raw non-spin-flip and spin-flip intensities, $\mathcal{I}^{++}_\mathrm{obs}$ (red) and $\mathcal{I}^{+-}_\mathrm{obs}$ (blue), obtained by integrating the peak intensity on the 2D detector while scanning the sample rotation angle $\omega$.
-    (b) Corrected non-spin-flip and spin-flip scattering intensities, $I^{++}(H,K,L)$ (red) and $I^{+-}(H,K,L)$ (blue) in reciprocal space.
-    The data were obtained by slicing along the $(H,0,2)$ line in the three-dimensional reciprocal space and integrating over a thickness of $\pm$ 0.025 r.l.u. along the $(K/2,-K,0)$ direction, which is perpendicular to the horizontal $(H0L)$ scattering plane, and over $\pm$ 0.03 r.l.u. along the $L$ direction.
+    (a) Observed non-spin-flip ($I^{++}_\mathrm{obs}$) and (b) spin-flip ($I^{+-}_\mathrm{obs}$) intensity maps of the $\bar{1}02$ nuclear Bragg reflection at $\omega = -44.9^\circ$, shown without polarization correction.
+    (c) Line profiles along the $X$ direction, obtained by integrating the intensities within the rectangular regions indicated by the dashed rectangles in (a) and (b).
+    The solid curves are Gaussian fit shown as guides to the eye.
     }
     \label{fig:polcorrection}
 \end{figure}
@@ -462,17 +456,11 @@ From Eqs.~\ref{eq:int_obs_pp} and \ref{eq:int_obs_pm}, the asymmetry between $\m
 \end{equation}
 Since $P_a(t)$ has already been determined from the \He polarization, $P_p$ can be obtained from this equation.
 The values of $P_p$ deduced from the measurements of the nuclear reflection were averaged, yielding $P_p = 0.86 \pm 0.06$.
-This value includes possible depolarization effects during the beam transport before reaching the \He filter.
-One possible reason for the relatively low $P_p$ in the present experiment is that the field magnitude of the Helmholtz coil was weaker than the typical value in previous triple-axis polarized neutron scattering measurements.
+The value of $P_p=0.86\pm0.06$ includes possible depolarization effects during the beam transport before reaching the \He filter.\label{rev:R2C10}
+One possible reason for the relatively low $P_p$ in the present experiment is that the field magnitude of the Helmholtz coil was weaker than the typical values in previous triple-axis polarized neutron scattering measurements at this instrument (2.5 -- 5 mT).
 We optimized the field of the Helmholtz coil to realize a smooth field connection between the sample and the \He filter and to maximize the performance of the \He filter.
-However, there is still room for improvement for the beam transport for the whole path.
-Using these parameters, we estimated the initial flipping ratio as $R(0) = (1+P_pP_a(0))/(1-P_pP_a(0)) = 12.7\pm 5.6$.
-
-Extinction effects can significantly reduce the absolute intensities of nuclear Bragg reflections. %
-However, in the present experiment, both the \He polarization and the incident neutron polarization were evaluated from intensity ratios measured using the same nuclear Bragg reflection. %
-For nuclear reflections, the coherent nuclear scattering is independent of the neutron spin state, and the observed NSF and SF channel intensities originate from the same nuclear scattering contribution. %
-Therefore, the extinction correction factor is identical for both measurements under the same scattering conditions and cancels in the intensity ratios. %
-Consequently, no explicit extinction correction was applied when evaluating the \He polarization and the incident neutron polarization.
+However, there is still room for improving the spin transport along the entire beam path.
+Using these parameters, we estimated the initial flipping ratio as $R(0) = (1+P_pP_a(0))/(1-P_pP_a(0)) = 12.7\pm 5.6$.\label{rev:R2C4}
 
 To check the validity of the polarization correction, we measured the intensity distributions near the $\bar{1}02$ reflection while varying the $\omega$ angle.
 % Fig.6 (a)の説明→(b)の説明。
@@ -502,7 +490,7 @@ Figure~\ref{fig:measured_Qregion}(d) shows the intensity distribution projected 
 We observed two incommensurate reflections near $(-1,0,1.5)$.
 To investigate the position of the reflections in more detail, we plotted the intensity distribution on the $(H,K,1.5)$ plane, which is perpendicular to the horizontal plane, as shown in Fig.~\ref{fig:measured_Qregion}(b).
 This reveals three incommensurate peaks surrounding $(-1,0,1.5)$.
-One of the reflections (labeled $q_1$ in Fig.~\ref{fig:measured_Qregion}(b)) can be indexed using the $q$-vector $\boldsymbol{q}_1 = (0.059, 0.019, 0.5)$.
+One of the reflections (labeled $q_1$ in Fig.~\ref{fig:measured_Qregion}(b)) can be indexed using the $q$-vector $\boldsymbol{q}_1 = (0.0585(2), 0.0192(3), 0.5)$.
 The other two reflections can be indexed using $\boldsymbol{q}_2$ and $\boldsymbol{q}_3$, which are obtained by threefold rotations of $\boldsymbol{q}_1$ about the $c^*$ axis.
 This relationship is consistent with the threefold rotational symmetry of the crystal structure about the $c$ axis.
 % Considering the fact that the crystal structure has threefold rotational symmetry about the $c$ axis, the other two reflections can also be indexed using $\boldsymbol{q}_2$ and $\boldsymbol{q}_3$ obtained by the threefold rotations of $\boldsymbol{q}_1$ about the $c^*$ axis.
@@ -510,11 +498,10 @@ Note that the unequal distribution of the magnetic intensities would be due to t
 We emphasize here that $\boldsymbol{q}_1$, $\boldsymbol{q}_2$, and $\boldsymbol{q}_3$ cannot lie within a single 2D plane passing through the reciprocal-space origin as shown in Fig.~\ref{fig:measured_Qregion}(a).
 This highlights the importance of three-dimensional reciprocal-space measurements for elucidating such complex incommensurate magnetic structures. %
 
-
-We thus applied polarization analysis using the \He filter to the incommensurate magnetic Bragg reflections near ($-1$, 0, 1.5). %
-We here recall that magnetic scatterings intensity is proportional to the squares of Fourier-transformed magnetic moments projected onto the plane perpendicular to the scattering vector $\boldsymbol{Q}$.
+We thus applied polarization analysis using the \He filter to the incommensurate magnetic Bragg reflections near ($-1$, 0, 1.5). \label{rev:R2C1} %
+We recall here that the magnetic scattering intensity is proportional to the squares of the Fourier-transformed magnetic moments projected onto the plane perpendicular to the scattering vector $\boldsymbol{Q}$.
 In the present experiment, the scattering vector $\boldsymbol{Q}$ was close to ($-1$, 0, 1.5) in reciprocal lattice units, and thus both the $c$-axis and in-plane components of the magnetic moments could contribute to the magnetic scattering. %
-By applying the longitudinal polarization analysis, we can separate the Fourier-transformed magnetic moments into the components parallel and perpendicular to the polarization vector of neutrons at the sample position; the former and the latter correspond to the NSF and SF scatterings, respectively. %
+In longitudinal polarization analysis, we can separate the Fourier-transformed magnetic moments into the components parallel and perpendicular to the polarization vector of neutrons at the sample position; the former and the latter correspond to the NSF and SF scatterings, respectively. %
 As shown in Fig. 2, the polarization vector was parallel to the guide field, which was vertical at the sample position.
 Therefore, the $c$-axis components of the magnetic moments were observed mainly as the SF scattering, while the in-plane components can contribute to both the SF and NSF scatterings.
 % We thus measured the spin-flip and non-spin-flip intensity distributions around $(-1,0,1.5)$ using the \Hensf.
@@ -524,11 +511,8 @@ To compare the spin-dependent intensities more quantitatively, line profiles alo
 The resulting line profiles are shown in Figs.~\ref{fig:measured_Qregion}(f) and \ref{fig:measured_Qregion}(g), respectively.
 At the reflection corresponding to $\boldsymbol{q}_3$, we found that the magnetic scattering intensity was dominated by spin-flip scattering, while at $\boldsymbol{q}_1$, the non-spin-flip scattering was more prominent.
 The asymmetry of the line profiles, defined as $(I^{++}-I^{+-})/(I^{++}+I^{+-})$, was calculated from the integrated intensities, and the results are summarized in Table~\ref{tab:asymmetry}.
-
-For magnetic reflections, the structure factors can depend on the spin states of the incident and scattered neutrons, and thus extinction effects do not necessarily cancel between the NSF and SF channels. %
-However, the magnetic reflections observed in the present study were relatively weak compared with the nuclear reflections. %
-Furthermore, the measurements were performed in the thermally induced intermediate magnetic phase of Mn$_3$WO$_6$, where the amplitudes of the ordered magnetic moments had not reached their maximum values. %
-Therefore, the extinction effects for these magnetic reflections are expected to be small, although they were not quantitatively evaluated, and no explicit extinction corrections were applied.
+For magnetic reflections, the structure factors can depend on the spin states of the incident and scattered neutrons, and thus the extinction effect could affect the asymmetry.\label{rev:R1C5-2} %
+However, we omitted corrections for the extinction effect in the present study because the observed magnetic reflections were relatively weak compared with the nuclear reflections, and the extinction effect is therefore expected to be small. %
 
 We compared the measured asymmetries with those calculated for different magnetic moment directions.
 Since the neutron polarization is parallel to the $z$ axis defined in Fig.~\ref{fig:measured_Qregion}(a), the spin-flip scattering arises from the Fourier-transformed magnetization components in the $xy$ plane, which contains the $a$ and $c$ axes.
@@ -612,17 +596,17 @@ In this work, we demonstrated polarized neutron diffraction measurements combini
 We established the correction procedure for the time-dependent neutron polarization and transmission using a nuclear Bragg reflection and the NMR signal, and confirmed its validity.
 The polarization analysis for the incommensurate magnetic reflections of \ce{Mn3WO6} was successfully performed, highlighting its importance for magnetic reflections outside the horizontal plane.
 
-In the present setup, the angular acceptance of the \Hensf~is limited to $\pm 4^\circ$, mainly by its geometry and distance from the sample.
+In the present setup, the angular acceptance of the \Hensf~is limited to $\pm4^\circ$, mainly by cell size and the sample-to-cell distance.\label{rev:R1C7}\label{rev:R2C5}
 This range could be extended by using a larger \He cell or reducing the sample-to-cell distance.
 We plan to develop a compact sample guide-field coil to reduce this distance and extend the angular acceptance.
 Although the present \textit{ex-situ} method requires time-dependent correction, it is possible to upgrade it to an \textit{in-situ} SEOP method.
 In fact, a compact \textit{in-situ} \Hensf~system has been recently developed at J-PARC~\cite{takahashi_development_2025}.
 This implementation is expected to maintain high neutron polarization and transmission throughout the experiment.
 
-Another challenge is combining the present setup with a sample magnet to study field-induced magnetic phases.
+Another challenge is combining the present setup with a sample magnet to study field-induced magnetic phases.\label{rev:R1C8}\label{rev:R2Cm1}
 Stray fields from the sample magnet may disturb the magnetic-field homogeneity around the \Hensf~and accelerate the relaxation of the \He polarization.
-Nevertheless, polarization analysis using a \Hensf~analyzer under magnetic fields up to 3 T has been demonstrated on D33 at ILL~\cite{singh_transition_2023}.
-These extensions would allow the present method to be applied to a broader range of magnetic materials.
+Nevertheless, polarization analysis using a \Hensf~analyzer under magnetic fields of up to 3 T has been demonstrated on the D33 instrument at ILL~\cite{singh_transition_2023}.
+These developments would allow the present method to be applied to a broader range of magnetic materials.
 
 \begin{acknowledgements}
 We thank Mr. Manabu Ohkawara for his kind support in operating the SEOP laser system in the 5G beamport experimental area, and Dr. Takuya Okudaira and Dr. Shusuke Takada for their constructive discussions.
